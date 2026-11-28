@@ -1,0 +1,12 @@
+# large raw data (see data/README.md for how to obtain)
+data/oxfordmanrealizedvolatilityindices.csv
+data/oxfordman.zip
+# external datasets placed manually by the user (never committed)
+data/external/
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+
+

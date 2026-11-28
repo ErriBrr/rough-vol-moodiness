@@ -1,0 +1,21 @@
+tweets: 28119 2018-01-01 -> 2023-03-10
+semaines (>=5 tweets): 268
+mood moyen: 0.1398 | bull_share moyen: 0.663
+semaines avec VIX: 263
+
+correlations (n = 263 semaines):
+  mood      : VIX niveau -0.148 | dVIX sem -0.197 | +1s +0.078 | +2s +0.103 | +4s +0.074 | +8s +0.045
+  bull_share: VIX niveau -0.161 | dVIX sem -0.048 | +1s +0.014 | +2s +0.027 | +4s +0.009 | +8s +0.107
+
+reverse (VIX predit le mood ?):
+  dVIX -> mood +1s : +0.004
+  dVIX -> mood +2s : +0.104
+  dVIX -> mood +4s : +0.174
+
+event study bull_share (log VIX relatif S0) :
+  +1s : eleve -0.013 | bas -0.004
+  +2s : eleve -0.004 | bas +0.001
+  +4s : eleve +0.031 | bas +0.033
+  +8s : eleve +0.067 | bas -0.044
+
+fig15_cramer_tweets.svg saved

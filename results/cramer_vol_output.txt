@@ -1,0 +1,23 @@
+appels uniques: 16701 2018-01-02 -> 2024-12-31
+{'start_long': 11794, 'hold_long': 4907}
+VIX: 2000-01-03 -> 2024-12-31 6261 jours
+
+semaines avec VIX: 349
+
+correlations hebdo (n = 349 semaines):
+  n_new   : VIX contemporain +0.078 | dlogVIX +4sem -0.020 | +8sem -0.019 | dlog rv5 +4sem -0.109
+  per_day : VIX contemporain +0.128 | dlogVIX +4sem -0.024 | +8sem -0.060 | dlog rv5 +4sem -0.094
+  conf    : VIX contemporain -0.110 | dlogVIX +4sem -0.015 | +8sem -0.071 | dlog rv5 +4sem +0.017
+
+VIX predit-il le volume d'appels ?
+  dlogVIX -> n_new +1 sem : +0.069
+  dlogVIX -> n_new +2 sem : +0.080
+  dlogVIX -> n_new +4 sem : +0.053
+
+Event study (log VIX relatif a la semaine 0, moyenne) :
+  +1 sem : forte activite -0.019 | faible +0.010
+  +2 sem : forte activite +0.009 | faible -0.004
+  +4 sem : forte activite -0.003 | faible -0.003
+  +8 sem : forte activite -0.019 | faible -0.001
+
+fig14_cramer.svg saved
