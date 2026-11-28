@@ -6,7 +6,12 @@ with **Mistral AI's Vibe agent** as research assistant — questions,
 hypotheses, pipeline design and code developed interactively, with every
 number produced by the scripted Python pipeline in `src/`. The framing is
 exploratory rather than academic; the methodology is not. Two independent
-investigations, both fully reproducible:
+investigations, plus a closing synthesis — all fully reproducible:
+
+**Context.** The starting point is the rough-volatility program of Gatheral,
+Jaisson & Rosenbaum (2018): log realized variance scales with H ≈ 0.1, and
+that single number carries forecasting content. Everything below extends,
+stress-tests or frames that program.
 
 ## 1. Is equity volatility multifractal, or just moody?
 
